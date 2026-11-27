@@ -1,0 +1,65 @@
+// 7일 집중 플랜 — 독해가 약한 학습자 기준 (매일 독해 포함, 독해 비중 약 35~40%)
+// route: '#/run/<프리셋>' 은 퀴즈 자동 시작, '#/reading/<id>' 는 지문 학습
+window.DATA = window.DATA || {};
+DATA.plan = [
+  {day:1, title:'진단 & N4 기초 다지기', focus:'현재 실력 진단 + N4 복습 + 독해 루틴 익히기', tasks:[
+    {label:'진단 테스트 (20문항)', route:'#/run/diag', min:20},
+    {label:'독해 전략 6가지 읽기', route:'#/reading/strategy', min:20},
+    {label:'N4 어휘 퀴즈', route:'#/run/vocab-n4', min:20},
+    {label:'N4 문법 퀴즈', route:'#/run/grammar-n4', min:30},
+    {label:'短文 정독: 동료에게 메모 (번역 ON)', route:'#/reading/r1', min:15},
+    {label:'短文 정독: 도서관 안내 (번역 ON)', route:'#/reading/r2', min:15},
+    {label:'短文 정독: 일기', route:'#/reading/r13', min:10},
+    {label:'오답노트 복습', route:'#/review', min:15},
+  ]},
+  {day:2, title:'문자·어휘 N3 + 접속사', focus:'N3 한자 읽기·표기 + 접속사로 글의 흐름 읽기', tasks:[
+    {label:'N3 한자읽기·표기 퀴즈', route:'#/run/moji-n3', min:30},
+    {label:'N3 한자 카드 학습', route:'#/kanji', min:20},
+    {label:'N3 문법 ① (★★)', route:'#/run/grammar-n3-2', min:30},
+    {label:'접속사 드릴', route:'#/run/conn', min:15},
+    {label:'短文: 걷기 스마트폰 (하이라이트 ON)', route:'#/reading/r3', min:15},
+    {label:'短文: 면접 안내 메일', route:'#/reading/r4', min:15},
+    {label:'오답노트 복습', route:'#/review', min:15},
+  ]},
+  {day:3, title:'문법 심화 + 지시어', focus:'N3 문법 완성 + 지시어 추적 훈련 + 中文 시작', tasks:[
+    {label:'N3 문법 ② (★★★)', route:'#/run/grammar-n3-3', min:30},
+    {label:'문장 배열(並べ替え)', route:'#/run/order', min:15},
+    {label:'지시어 드릴', route:'#/run/demo', min:15},
+    {label:'短文: 할머니의 말 (지시어)', route:'#/reading/r5', min:15},
+    {label:'中文: 「すみません」이라는 말', route:'#/reading/r6', min:20},
+    {label:'청해: 과제이해·포인트이해', route:'#/run/listen-1', min:20},
+    {label:'오답노트 복습', route:'#/review', min:15},
+  ]},
+  {day:4, title:'어휘 응용 + 中文 실전', focus:'문맥·유의어·용법 + 경어·자타동사 + 타이머 독해', tasks:[
+    {label:'문맥규정·言い換え·用法', route:'#/run/moji-apply', min:30},
+    {label:'경어 퀴즈', route:'#/run/keigo', min:15},
+    {label:'자·타동사 퀴즈', route:'#/run/jita', min:10},
+    {label:'中文: 아침형 생활 (타이머 ON)', route:'#/reading/r7', min:20},
+    {label:'中文: 식품 로스 (타이머 ON)', route:'#/reading/r8', min:20},
+    {label:'文章の文法', route:'#/run/bunsho', min:15},
+    {label:'오답노트 복습', route:'#/review', min:15},
+  ]},
+  {day:5, title:'독해 집중의 날', focus:'長文·情報検索 공략 + 청해 마무리', tasks:[
+    {label:'長文: 실패에서 배우는 것', route:'#/reading/r9', min:25},
+    {label:'情報検索: 스포츠센터 교실', route:'#/reading/r11', min:15},
+    {label:'情報検索: 아르바이트 모집', route:'#/reading/r12', min:15},
+    {label:'독해 문제 연속 풀이', route:'#/run/reading-mix', min:25},
+    {label:'의성어·의태어', route:'#/run/gion', min:15},
+    {label:'청해: 개요·발화표현·즉시응답', route:'#/run/listen-2', min:20},
+    {label:'약점 집중 퀴즈', route:'#/run/weak', min:20},
+    {label:'오답노트 복습', route:'#/review', min:15},
+  ]},
+  {day:6, title:'모의시험 & 분석', focus:'실전 감각 + 약점 영역 집중 보완', tasks:[
+    {label:'실전형 모의시험', route:'#/mock', min:90},
+    {label:'모의시험 결과 분석 후 약점 집중 퀴즈', route:'#/run/weak', min:30},
+    {label:'長文: 이웃과의 관계', route:'#/reading/r10', min:25},
+    {label:'오답노트 복습', route:'#/review', min:20},
+  ]},
+  {day:7, title:'총정리', focus:'오답 완전 정복 + 최종 점검', tasks:[
+    {label:'오답노트 전체 복습', route:'#/review', min:40},
+    {label:'모의시험 2회차 (미니 또는 실전형)', route:'#/mock', min:40},
+    {label:'독해 전략 다시 읽기', route:'#/reading/strategy', min:15},
+    {label:'독해 문제 연속 풀이 (실전 감각)', route:'#/run/reading-mix', min:25},
+    {label:'시험 정보 & 당일 체크리스트', route:'#/essentials/exam', min:10},
+  ]},
+];
